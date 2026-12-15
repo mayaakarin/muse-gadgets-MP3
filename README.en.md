@@ -20,6 +20,7 @@ The agent can send audio at whatever timing it likes, so this also works for ala
 When this skill finishes, make an audio that says "The work is finished" and send it to the gadget.
 
 An example setup for returning talk replies as audio is in the separate file muse_setup.en.md.
+<img src="talk-mp3-flow-final-en.png" alt="それっぽくトークの返事に音声で返すには" width="480">
 
 It is specified as a path, but in practice the path is not something to worry about. Files stored inside Muse are not something the user needs to be aware of. And if the user places any MP3 they made where Muse can reach it (again, without having to think about it) and tells Muse to send it, Muse sends it to the gadget.
 
